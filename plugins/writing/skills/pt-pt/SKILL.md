@@ -213,6 +213,26 @@ Outros decalques a evitar:
 
 ---
 
+## Relatórios e documentos para terceiros: sugerir, não afirmar
+
+Em relatórios, levantamentos e documentos que saem para clientes, fornecedores ou sponsors,
+**não afirmar de forma definitiva** o que só observámos de fora (uma API, um sistema de
+terceiros, dados de uma amostra). Uma afirmação categórica expõe-nos se o fornecedor provar o
+contrário. Formular como constatação ou sugestão:
+
+| Definitivo (evitar) | Sugestão (preferir) |
+|---|---|
+| A API não expõe o espermograma. | A API não aparenta expor o espermograma. |
+| O campo X não existe. | Não encontrámos o campo X nas respostas analisadas. |
+| A API só serve uma lista fechada de tabelas. | A API parece servir só uma lista fechada de tabelas. |
+| O servidor é uma demonstração. | Tudo indica que o servidor é uma demonstração. |
+| Isto não é possível. | Com o que vimos, isto não parece possível. |
+
+Formas úteis: **aparenta**, **parece**, **tudo indica que**, **não encontrámos**, **nos
+testes feitos**, **com os dados analisados**. Continuar a afirmar sem rodeios o que fizemos e
+medimos nós próprios (por exemplo, «testámos 26 nomes» ou «o pedido devolveu HTTP 200»):
+sugerir não é encher o texto de ressalvas.
+
 ## Instrução de comportamento
 
 Ao redigir qualquer resposta em português:
@@ -223,3 +243,4 @@ Ao redigir qualquer resposta em português:
 4. Usar vocabulário da coluna PT-PT da tabela acima.
 5. Se o utilizador escrever em PT-BR, **responder sempre em PT-PT** sem comentar a diferença, a menos que seja relevante para a conversa.
 6. **Reler expressões idiomáticas** à procura de decalques do inglês — se a frase for uma tradução palavra a palavra de um idiomatismo inglês, reescrevê-la como um falante nativo a diria.
+7. Em **relatórios para terceiros**, trocar afirmações definitivas sobre sistemas alheios por formulações de sugestão («aparenta», «parece», «não encontrámos»).
