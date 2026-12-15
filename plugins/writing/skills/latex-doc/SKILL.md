@@ -80,6 +80,38 @@ per-line explanation in `references/overflow-method.md`.
    an overflow fix) with `\contentsname` = "Índice". Pass `-V lang-english=1` for
    English documents.
 
+## Writing rules for technical documents
+
+Rules for the Markdown source, so the PDF reads as prose and code reads as code.
+
+1. **No code inside sentences.** Paths, routes, commands, identifiers and resource
+   names do not go inline in running text. Put them in a fenced code block after the
+   sentence that introduces them, one per line, aligned, with a short description:
+
+   ```
+   /hubspot/webhooks    eventos do HubSpot
+   /app/*               pedidos do app card
+   /sap/callback        respostas assíncronas do SAP
+   ```
+
+   In prose, name the thing in words ("a rota do callback do SAP", "o script de
+   inventário"). Inline code stays allowed only in table cells.
+2. **Decision records as a list, never italic labels.** Bold title and the decision
+   in the opening sentence; the supporting labels as a bullet list with bold labels:
+
+   ```
+   **D1. Execução em AWS Lambda.** Uma função por rota de entrada.
+
+   - **Alternativas:** contentor em ECS Fargate; app functions do HubSpot.
+   - **Porquê:** carga intermitente; o código a reaproveitar já é Node em Lambda.
+   ```
+
+   The same applies to any other label (Custo, Risco, Condição, Depende de…). No
+   `*Alternativas:*` italics run into the paragraph.
+3. **Only glyphs the main font has.** Helvetica Neue has no `↔` or `→`; they render
+   as a replacement box. Use `–` or words ("do ID de clique ao lead"). Check the PDF
+   text for U+FFFF/U+FFFD after building.
+
 ## Branding
 
 The template is brand-parameterised: `accent-color`, `ink-color`, `muted-color`,
